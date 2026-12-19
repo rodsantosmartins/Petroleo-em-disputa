@@ -1,5 +1,7 @@
 # Petróleo em Disputa
 
+**Site:** https://rodsantosmartins.github.io/Petroleo-em-disputa/
+
 Painel sobre três disputas que definem quanto da receita do petróleo fica com o Estado do Rio de Janeiro:
 
 - **Lei 12.734/2012**: redistribuição dos royalties e da participação especial (ADI 4917), com projeção da perda do ERJ até 2055.
@@ -25,3 +27,7 @@ A guia **Metodologia** reúne o método e o download das três notas metodológi
 ## Fonte do modelo de longo prazo
 
 MARTINS, Rodrigo Santos. *Sustentabilidade fiscal em contextos de riquezas temporárias*: royalties e seus impactos na gestão pública e nas condições de vida da população em municípios fluminenses (2000–2025). Tese (Doutorado em População, Território e Estatísticas Públicas) – Escola Nacional de Ciências Estatísticas, Instituto Brasileiro de Geografia e Estatística, Rio de Janeiro, 2027. Inédita.
+
+## Licença
+
+Conteúdo licenciado sob a [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Pode ser copiado, adaptado e redistribuído, inclusive para fins comerciais, desde que seja citada a autoria (Rodrigo Martins e Sarah Toledo) e indicado se houve alterações. Veja o arquivo `LICENSE`.
