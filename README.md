@@ -12,12 +12,6 @@ A guia **Metodologia** reúne o método e o download das três notas metodológi
 
 **Autores:** Rodrigo Martins e Sarah Toledo.
 
-## Como publicar no GitHub Pages
-
-1. Envie o conteúdo desta pasta para a raiz do repositório (`index.html`, `.nojekyll`, `.gitignore`, `README.md`).
-2. No repositório, abra **Settings → Pages**, escolha **Deploy from a branch**, a branch `main` e a pasta `/ (root)`, e salve.
-3. O endereço do site aparece na mesma página depois de um ou dois minutos.
-
 ## Observações
 
 - O site é um único arquivo HTML. Dados, fontes e as notas metodológicas em PDF estão dentro dele, e nenhum servidor é necessário.
