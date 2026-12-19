@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Para citar este painel, usar os dados abaixo."
+type: software
+title: "Petróleo em Disputa: royalties e participação especial do Estado do Rio de Janeiro"
+abstract: "Painel sobre três disputas que definem quanto da receita do petróleo fica com o Estado do Rio de Janeiro: a redistribuição dos royalties e da participação especial pela Lei 12.734/2012 (ADI 4917), com projeção da perda do ERJ até 2055 em três cenários; a vinculação de royalties à educação e à saúde pela Lei 12.858/2013 (ADI 6277); e a participação especial de Tupi, Tartaruga Verde e Berbigão/Sururu retida em juízo. Permite simular Brent, câmbio e produção, e gera relatórios gerenciais e notas metodológicas em PDF."
+authors:
+  - family-names: Martins
+    given-names: Rodrigo
+  - family-names: Toledo
+    given-names: Sarah
+version: "23"
+license: CC-BY-4.0
+url: "https://rodsantosmartins.github.io/Petroleo-em-disputa/"
+repository-code: "https://github.com/rodsantosmartins/Petroleo-em-disputa"
+date-released: "2026-12-19"
+keywords:
+  - royalties
+  - participação especial
+  - Lei 12.734/2012
+  - Lei 12.858/2013
+  - depósitos judiciais
+  - federalismo fiscal
+  - Estado do Rio de Janeiro
