@@ -8,7 +8,7 @@ Painel sobre três disputas que definem quanto da receita do petróleo fica com 
 - **Lei 12.858/2013**: vinculação de royalties à educação e à saúde (ADI 6277).
 - **Depósitos judiciais de PE**: participação especial de Tupi, Tartaruga Verde e Berbigão/Sururu retida em juízo.
 
-A guia **Metodologia** reúne o método, o download das três notas metodológicas e os relatórios gerenciais (PDF). O painel de premissas permite simular outros valores de Brent, câmbio e produção; com premissas simuladas, os relatórios seguem o cenário escolhido e as notas saem com um anexo de resultados desse cenário. O menu **Outros painéis**, no cabeçalho, leva ao painel do [Brent de equilíbrio do Rioprevidência](https://rodsantosmartins.github.io/Fronteira-de-Equilibro-Rioprevidencia/).
+A guia **Metodologia** reúne o método, o download das três notas metodológicas e os relatórios gerenciais (PDF). O painel de premissas permite simular outros valores de Brent, câmbio e produção; com premissas simuladas, os relatórios seguem o cenário escolhido e as notas saem com um anexo de resultados desse cenário. O menu **Outros painéis**, no cabeçalho, leva aos painéis do [Brent de equilíbrio do Rioprevidência](https://rodsantosmartins.github.io/Fronteira-de-Equilibro-Rioprevidencia/) e da [securitização de royalties](https://rodsantosmartins.github.io/Securitizacao-Delaware/).
 
 **Autores:** Rodrigo Martins e Sarah Toledo.
 
@@ -30,7 +30,7 @@ MARTINS, Rodrigo Santos. *Sustentabilidade fiscal em contextos de riquezas tempo
 
 ## Como citar
 
-MARTINS, Rodrigo; TOLEDO, Sarah. *Petróleo em Disputa*: royalties e participação especial do Estado do Rio de Janeiro. Versão 25. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Petroleo-em-disputa/. Acesso em: dd mmm. aaaa.
+MARTINS, Rodrigo; TOLEDO, Sarah. *Petróleo em Disputa*: royalties e participação especial do Estado do Rio de Janeiro. Versão 26. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Petroleo-em-disputa/. Acesso em: dd mmm. aaaa.
 
 O arquivo `CITATION.cff` traz os mesmos dados no formato que o GitHub lê: o botão **Cite this repository** aparece na página do repositório.
 
