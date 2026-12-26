@@ -30,7 +30,7 @@ MARTINS, Rodrigo Santos. *Sustentabilidade fiscal em contextos de riquezas tempo
 
 ## Como citar
 
-MARTINS, Rodrigo; TOLEDO, Sarah. *Petróleo em Disputa*: royalties e participação especial do Estado do Rio de Janeiro. Versão 29. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Petroleo-em-disputa/. Acesso em: dd mmm. aaaa.
+MARTINS, Rodrigo; TOLEDO, Sarah. *Petróleo em Disputa*: royalties e participação especial do Estado do Rio de Janeiro. Versão 30. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Petroleo-em-disputa/. Acesso em: dd mmm. aaaa.
 
 O arquivo `CITATION.cff` traz os mesmos dados no formato que o GitHub lê: o botão **Cite this repository** aparece na página do repositório.
 
